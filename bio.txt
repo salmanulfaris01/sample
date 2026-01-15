@@ -1,0 +1,5 @@
+I’m Midlaj, a BSc Computer Science graduate with a strong interest in Data Analytics. My curiosity about how data shapes decisions led me to pursue a 6-month analytics skill development program to sharpen my technical and analytical abilities.
+
+I enjoy working with data tools like Excel, Power BI, SQL and Python — using them to clean, visualize, and extract insights from real-world datasets. Turning raw numbers into meaningful stories is what excites me most.
+
+My goal is to build a career in data-driven problem-solving, helping businesses make smarter decisions through insights that truly matter.
